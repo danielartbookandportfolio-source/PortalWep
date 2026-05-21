@@ -1,0 +1,295 @@
+/* ========================= */
+/* RESET BASICO */
+/* ========================= */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+*:focus{
+    outline: none;
+}
+
+/* ========================= */
+/* BODY */
+/* ========================= */
+body{
+    background: #141414;
+    font-family: Arial, sans-serif;
+
+    width: 100%;
+    height: 100vh;
+
+    overflow: hidden;
+}
+
+/* ========================= */
+/* LOGIN PAGE */
+/* ========================= */
+.login-page{
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+/* ========================= */
+/* LEFT IMAGE */
+/* ========================= */
+.login-left{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+.login-left img{
+    width: 90vw;
+    height: 100vh;
+
+    margin-right: 10vw;
+
+     display: flex;
+    align-items: center;
+    justify-content: center;
+
+    display: block;
+}
+
+/* ========================= */
+/* RIGHT SIDE */
+/* ========================= */
+.login-right{
+    position: absolute;
+
+    top: 5vh;
+    right: 5vw;
+
+    z-index: 10;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ========================= */
+/* LOGIN CARD */
+/* ========================= */
+.login-card{
+
+    width: 30vw;
+    height: 80vh;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(27,27,27,0.95),
+            rgba(20,20,20,0.96)
+        );
+
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 2vw;
+
+    padding: 5vh;
+
+    box-shadow:
+        0 24px 48px rgba(0,0,0,0.8),
+        inset 0 1px 0 rgba(255,255,255,0.03);
+
+    backdrop-filter: blur(14px);
+
+    display: flex;
+    flex-direction: column;
+
+    text-align: center;
+}
+
+/* ========================= */
+/* TITLE */
+/* ========================= */
+.login-Title{
+    color: white;
+
+    font-size: 3vw;
+    font-weight: 700;
+
+    font-family: 'Orbitron', sans-serif;
+}
+
+/* ========================= */
+/* FORM */
+/* ========================= */
+.login-form{
+    width: 25vw;
+    height: 10vh;
+}
+
+/* ========================= */
+/* INPUT GROUP */
+/* ========================= */
+.input-group{
+    width: 100%;
+    padding: 0.5vw;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 1vw;
+}
+
+/* ========================= */
+/* INPUTS */
+/* ========================= */
+.login-card input{
+    width: 25vw;
+    height: 7.5vh;
+
+    margin-top: 1vw;
+    padding: 1vw;
+
+    border: 1px solid #2b2b2b;
+    border-radius: 1vw;
+
+    background: rgba(20,20,20,0.95);
+
+    color: white;
+
+    font-size: 1.25vw;
+
+    transition: 0.2s;
+}
+
+.login-card input:focus{
+    border-color: #6c3bff;
+
+    box-shadow:
+        0 0 12px rgba(108,59,255,0.4);
+}
+
+/* ========================= */
+/* PLACEHOLDER */
+/* ========================= */
+.login-card input::placeholder{
+    color: #8a8a8a;
+}
+
+/* ========================= */
+/* BUTTONS */
+/* ========================= */
+.login-buttons{
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 4vh;
+
+    margin-top: 4vh;
+}
+
+/* ========================= */
+/* BUTTON */
+/* ========================= */
+.login-buttons button{
+    width: 100%;
+    height: 10vh;
+
+    border: none;
+    border-radius: 1vw;
+
+    cursor: pointer;
+
+    color: white;
+
+    font-size: 1.5vw;
+    font-weight: 600;
+
+    line-height: 1;
+
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    transition: 0.2s;
+}
+
+/* ========================= */
+/* PRIMARY BUTTON */
+/* ========================= */
+.primary-button{
+    background:
+        linear-gradient(
+            90deg,
+            #5c2dff,
+            #7b57ff
+        );
+}
+
+.primary-button:hover{
+    transform: translateY(-2px);
+
+    background:
+        linear-gradient(
+            90deg,
+            #7147ff,
+            #9778ff
+        );
+}
+
+/* ========================= */
+/* SECONDARY BUTTON */
+/* ========================= */
+.secondary-button{
+    background: #232323;
+
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.secondary-button:hover{
+    background: #2f2f2f;
+
+    transform: translateY(-2px);
+}
+
+/* ========================= */
+/* RESULT */
+/* ========================= */
+#result{
+    margin-top: auto;
+
+    color: white;
+
+    text-align: center;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+@media (max-width: 900px){
+
+    .login-right{
+        left: 50%;
+        right: auto;
+
+        transform: translate(-50%, -50%);
+    }
+
+    .login-card{
+        width: 90vw;
+        max-width: 420px;
+    }
+
+    .login-left::after{
+        background:
+            rgba(0,0,0,0.7);
+    }
+}

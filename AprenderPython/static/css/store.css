@@ -1,0 +1,194 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+*:focus{
+    outline: none;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+
+/* ========================= */
+/* STORE CONTAINER */
+/* ========================= */
+.store-container {
+    height: 50vh;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;     /* centra horizontal */
+
+    padding: 10vh;
+}
+
+.store-header h1 {
+    font-size: 2vw;
+}
+
+/* ========================= */
+/* SLIDER CONTAINER */
+/* ========================= */
+.storeGrid {
+
+    display: flex;
+     flex-wrap: nowrap;
+    gap: 20px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+
+    width: 80vw;
+    height: 70vh;
+
+    margin: 0 auto; /* ESTO LO CENTRA EN PANTALLA */
+
+    box-sizing: border-box;
+}
+
+/* ocultar scrollbar */
+.storeGrid::-webkit-scrollbar {
+    display: none;
+}
+
+/* ========================= */
+/* CARD - 3 VISIBLE REAL */
+/* ========================= */
+.store-card {
+
+    position: relative;
+
+    flex: 0 0 auto;
+
+    width: 25vw;
+    height: 55vh;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: flex-start;
+
+    gap: 1vh;
+
+    padding: 1vw;
+
+    overflow: hidden;
+
+    scroll-snap-align: start;
+
+    background: #1a1a1a;
+    border-radius: 1vw;
+    color: white;
+
+    box-sizing: border-box;
+
+    transition: transform 0.2s ease;
+}
+
+/* ========================= */
+/* IMAGEN (FIX DEFINITIVO) */
+/* ========================= */
+.store-card img {
+    width: 100%;
+    height: 140px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+    margin-bottom: 10px;
+
+    display: block;
+}
+
+/* ========================= */
+/* TEXTO */
+/* ========================= */
+.store-CardText {
+    position: absolute;
+    top: 37.5vh;
+    font-size: 1.5vw;
+}
+
+.buy-button:hover {
+    background: #1f5bd0;
+}
+
+.slider-left{
+    
+    position: absolute;
+
+    width: 4vw;
+    height: 12vh;
+
+    top: 40vh;
+    left: 5vw;
+
+    border: none;
+    border-radius: 0.75vw;
+
+    background:   #3a3a3a;
+    color: white;
+
+}
+
+.slider-left:hover{
+    transform: translateY(-0.5vh);
+}
+
+.slider-right{
+    
+    position: absolute;
+
+    width: 4vw;
+    height: 12vh;
+
+    top: 40vh;
+    right: 5vw;
+
+    border: none;
+    border-radius: 0.75vw;
+
+    background: #3a3a3a;
+    color: white;
+
+}
+
+.slider-right:hover{
+    transform: translateY(-0.5vh);
+}
+
+.buttomBuy{
+
+    position: absolute;
+
+    top: 45vh;
+
+    width: 12vw;
+    height: 6vh;
+
+    border-radius: 0.5vw;
+
+    font-size: 1.5vw;
+    font-weight: bold;
+
+    color: white;
+
+    background: #2d2d2d;
+
+    border: none;
+}
+
+.buttomBuy:hover{
+        background: gray;
+}

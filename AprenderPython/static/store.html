@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Prime Rift Store</title>
+
+    <link rel="stylesheet" href="/static/css/store.css">
+    <link rel="stylesheet" href="/static/topBar.css">
+
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- TOP BAR -->
+    <!-- ========================= -->
+    <header class="topbar">
+
+        <div class="logoPanel" onclick="goHome()">
+            <span class="logoPanel-Text">PRIME RIFT</span>
+        </div>
+
+        <nav class="Top-left-tabs">
+
+            <button id="homeButton">Inicio</button>
+            <button id="charactersButton">Personajes</button>
+            <button id="newsButton">Noticias</button>
+            <button id="storeButton">Tienda</button>
+
+        </nav>
+
+        <div class="buttomTopPanel" onclick="goToLogin()">
+            <h1 class="buttonTopPanel-Text">Login</h1>
+        </div>
+
+    </header>
+
+    <!-- ========================= -->
+    <!-- STORE -->
+    <!-- ========================= -->
+    <main class="store-container">
+
+        <!-- ========================= -->
+        <!-- SLIDER WRAPPER -->
+        <!-- ========================= -->
+        <section class="store-slider-wrapper">
+
+            <button class="slider-btn slider-left" onclick="scrollStore(-1)">◀</button>
+            <button class="slider-btn slider-right" onclick="scrollStore(1)">▶</button>
+
+            <section class="storeGrid" id="storeGrid">
+                <!-- ITEMS DINÁMICOS -->
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- ========================= -->
+    <!-- SCRIPTS EXTERNOS -->
+    <!-- ========================= -->
+
+    <script src="/static/js/routes.js" defer></script>
+    <script type="module" src="/static/js/index.js"></script>
+    <script src="/static/js/topbar.js" defer></script>
+    <script src="/static/js/auth.js" defer></script>
+    <script src="/static/js/app.js" defer></script>
+
+    <!-- ⚠️ IMPORTANTE -->
+    <!-- Solo deja UN archivo encargado del store -->
+    <script src="/static/js/store.js" defer></script>
+
+</body>
+
+</html>

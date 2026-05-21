@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Arcane Shop - Login</title>
+
+    <!-- TOPBAR CSS -->
+    <link rel="stylesheet" href="/static/topBar.css">
+    <!-- LOGIN CSS -->
+    <link rel="stylesheet" href="/static/login.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- TOPBAR -->
+    <!-- ========================= -->
+    <header class="topbar">
+
+        <div class="logoPanel"  onclick="goHome()">
+            <span class="logoPanel-Text">
+                PRIME RIFT
+            </span>
+        </div>
+        
+        <nav class="Top-left-tabs">
+
+            <button>Descripcion del juego</button>
+            <button>Personajes</button>
+            <button>Noticias</button>
+            
+            <button onclick="goStore()">
+                Tienda
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ========================= -->
+    <!-- LOGIN PAGE -->
+    <!-- ========================= -->
+    <main class="login-page">
+
+        <!-- LEFT IMAGE -->
+        <div class="login-left">
+            <img src="/static/images/menuPrincipal/faction_custodios.png" alt="Arcane Shop Login">
+        </div>
+
+        <!-- RIGHT LOGIN -->
+        <div class="login-right">
+
+            <div class="login-card">
+
+                <h2 class="login-Title">
+                    Welcome to Arcane Shop
+                </h2>
+
+                <div class="login-form">
+
+                    <!-- USERNAME -->
+                    <div class="input-group">
+                        <input id="name" type="text" placeholder="Username">
+                    </div>
+
+                    <!-- PASSWORD -->
+                    <div class="input-group">
+                        <input id="password" type="password" placeholder="Password">
+                    </div>
+
+                    <!-- BUTTONS -->
+                    <div class="login-buttons">
+
+                        <button class="primary-button" onclick="login()">
+                            Login
+                        </button>
+
+                        <button class="secondary-button" onclick="register()">
+                            Register
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- RESULT -->
+                <p id="result"></p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- ========================= -->
+    <!-- SCRIPTS -->
+    <!-- ========================= -->
+    <script src="/static/js/topbar.js"></script>
+    <script src="/static/js/auth.js"></script>
+    <script src="/static/js/products.js"></script>
+    <script src="/static/js/app.js"></script>
+
+</body>
+
+</html>

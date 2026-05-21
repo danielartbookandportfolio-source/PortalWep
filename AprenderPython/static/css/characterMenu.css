@@ -1,0 +1,168 @@
+/* ========================= */
+/* RIGHT PANEL */
+/* ========================= */
+.profile-character {
+    flex: 3;
+
+    /* SIZE */
+    width: 75vw;
+    height: 85vh;
+
+    /* BACKGROUND */
+    background: #15151c;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16vw;
+
+    /* VISUAL */
+    border-radius: 2vw;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* ========================= */
+/* CARD (CONTENEDOR REAL) */
+/* ========================= */
+.card {
+    background: #1b1b24;
+    padding: 16px;
+    border-radius: 12px;
+
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* TITLES */
+.card h3 {
+    margin: 0 0 10px 0;
+    color: #c7a6ff;
+}
+
+/* ========================= */
+/* CHARACTER INFO */
+/* ========================= */
+.character-info {
+    text-align: center;
+}
+
+/* IMAGE (si la agregas después) */
+.character-card img {
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+
+    border-radius: 12px;
+    margin-top: 10px;
+    object-fit: contain;
+}
+
+/* TEXT */
+.character-info p {
+    margin: 6px 0;
+}
+
+.matchmaking {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0,0,0,0.85);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    font-size: 24px;
+    z-index: 9999;
+}
+
+.hidden {
+    display: none;
+}
+
+.play-button {
+    margin-top: -32px;
+
+    width: 20%;
+    align-self: center;
+
+    padding: 24px 32px;
+
+    background: linear-gradient(90deg, #7c5cff, #00d4ff);
+    border: none;
+    border-radius: 12px;
+
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+/* HOVER */
+.play-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(0, 212, 255, 0.45);
+    filter: brightness(1.1);
+}
+
+/* CLICK */
+.play-button:active {
+    transform: translateY(1px) scale(0.98);
+}
+
+.play-button:hover::after {
+    left: 120%;
+}
+
+.team-display-mini {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 64px;
+
+    width: 100%;
+    padding: 120px 0;
+}
+
+/* CARD BASE CON TAMAÑO REAL */
+.team-card-mini {
+    width: 160px;
+    height: 200px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 10px;
+    border-radius: 14px;
+
+    background: rgba(255, 255, 255, 0.06);
+    color: white;
+
+    transition: 0.3s;
+}
+
+/* IMAGEN MÁS GRANDE */
+.team-card-mini img {
+    width: 65px;
+    height: 65px;
+
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* MAIN (CENTRO DESTACADO) */
+.team-card-mini.main {
+    transform: scale(1.2);
+
+    border: 2px solid #7c5cff;
+    box-shadow: 0 0 15px rgba(124, 92, 255, 0.5);
+}
+
+/* SIDES MÁS SUAVES */
+.team-card-mini.side {
+    opacity: 0.6;
+}

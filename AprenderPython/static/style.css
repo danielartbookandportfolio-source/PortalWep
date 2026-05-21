@@ -1,0 +1,263 @@
+body{
+    background: #141414;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+.panelInfo{
+    width: 100vw;
+
+    display: flex;
+    justify-content: center;
+
+    margin-top: 2vh;
+}
+
+.panelInfo-Outline{
+    width: 80vw;
+    height: 60vh;
+
+    display: flex;
+    justify-content: center;
+
+    overflow: hidden;
+    border-radius: 2vw;
+
+    border: 0.25vw solid #333;
+}
+
+.panelInfo-Image{
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+}
+
+/* imagen */
+.hero-image img{
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    display: block;
+}
+
+/* texto */
+.panelInfo-text{
+    position: absolute; /* ahora es relativo al panel */
+
+    width: 25vw;
+    height: 6vh;
+
+    left: 15vw;
+    top: 55vh;
+
+    background: rgba(0, 0, 0, 0.625);
+    padding: 2vw;
+
+    z-index: 10; /* encima de la imagen */
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.panelInfo-text h1{
+    font-size: 3vh;
+    color: #ffffff;
+    margin: 2vh 0 0 0;
+}
+
+.panelInfo-text p{
+    font-size: 2.5vh;
+    color: rgba(200, 200, 200, 1);
+    margin: 2vh;
+}
+
+/* ========================= */
+/* FLECHAS FIX DEFINITIVO */
+/* ========================= */
+.hero-arrow{
+    position: absolute;
+    top: 38vh;
+
+    width: 4vw;
+    height: 11vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:  #3a3a3a;
+    color: white;
+
+    font-size: 4vh;
+    font-weight: bold;
+
+    border: none;
+    cursor: pointer;
+
+    z-index: 9999;
+
+    transition: 0.2s;
+
+    border-radius: 1vh;
+}
+
+/* izquierda */
+.hero-arrow.left{
+    left: 10.5vw;
+}
+
+/* derecha */
+.hero-arrow.right{
+    right: 9.5vw;
+}
+
+/* hover */
+.hero-arrow:hover{
+    background: rgba(0,0,0,0.7);
+}
+
+/* ========================= */
+/* SECTION TITLE */
+/* ========================= */
+.section-title{
+    text-align: center;
+    margin-top: 60px;
+    font-size: 36px;
+    color: #ffffff;
+}
+
+/* ========================= */
+/* PRODUCTS */
+/* ========================= */
+.products-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 20vw);
+
+    justify-content: center; /* horizontal */
+    align-content: top;   /* vertical */
+
+    justify-items: center;   /* centra cada card */
+}
+
+.card{
+    width: 15vw;
+    height: 37.5vh;
+
+    background: #1f1f1f;
+    border-radius: 2vh;
+    overflow: hidden;
+    transition: 0.2s;
+
+    justify-content: center;
+
+    padding: 2vh;
+}
+
+.card:hover{
+    transform: translateY(-12px);
+    border-color: #ffffff;
+}
+
+.card img {
+    width: 30vh;
+    height: 20vh;
+    object-fit: contain;
+    border-radius: 2vh;
+    background: #111;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    line-height: 0.1;
+}
+
+.card p{
+    color: #ffffff;
+}
+
+.card button{
+    width: 30vh;
+    height: 6.125vh;
+
+    background: #6c3bff;
+    color: white;
+    border: none;
+    border-radius: 1vh;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.card button:hover{
+    background: #ffffff;
+}
+
+/* ========================= */
+/* MAIN BOX */
+/* ========================= */
+.page-layout {
+    width: 80vw;
+    height: 60vh;
+
+    margin: 3vh auto; /* centra horizontalmente */
+
+    padding: 2vh;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+
+    background: linear-gradient(180deg, #1b1b1b, #141414);
+    border: 0.25vw solid rgba(255, 255, 255, 0.08);
+    border-radius: 4vh;
+
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.products-section{
+    font-size: 2vh;
+}
+
+.section-title{
+    font-size: 3vh;
+    margin-top: 24px;
+}
+
+.panel-dots {
+    position: absolute;
+    display: flex;
+
+    gap: 1vw;
+    justify-content: center;
+    align-items: center;
+
+    margin:center;
+    margin-top: 52.5vh;
+}
+
+.dot {
+    width: 1.25vw;
+    height: 1.25vw;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.dot.active {
+    background: #ffffff;
+    transform: scale(1.3);
+}

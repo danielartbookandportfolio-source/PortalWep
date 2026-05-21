@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>User Account - Arcane Shop</title>
+
+<link rel="stylesheet" href="/static/topBar.css">
+<link rel="stylesheet" href="/static/css/userStats.css">
+<link rel="stylesheet" href="/static/css/characterMenu.css">
+<link rel="stylesheet" href="/static/css/inMatchingQueue.css">
+
+</head>
+
+<body>
+
+    <!-- TOP BAR -->
+    <header class="topbar">
+
+        <div class="logoPanel"  onclick="goHome()">
+            <span class="logoPanel-Text">
+                PRIME RIFT
+            </span>
+        </div>
+
+        <nav class="Top-left-tabs">
+            
+            <button id="homeButton">Inicio</button>
+            <button id="charactersButton">Personajes</button>
+            <button id="newsButton">Noticias</button>
+            <button id="storeButton">Tienda</button>
+
+        </nav>
+
+        <div class="buttomTopPanel" onclick="logout()">
+            <h1 class="buttonTopPanel-Text">
+                Logout
+            </h1>
+        </div>
+
+    </header>
+
+<!-- MAIN PROFILE -->
+<main class="account-layout">
+    
+    <!-- LEFT PANEL -->
+    <section class="profile-stats">
+        <div class="profile-avatar">
+            <img src="/static/images/avatar/avatar_01.png" alt="Profile Picture" id="profileImg">
+        </div>
+        
+        <div class="user-namePanel">
+            <span class="user-nameText" id="userNameID">Loading...</span>
+        </div>
+
+<div class="level-boxPanel">
+
+<h3>Level <span id="level">1</span></h3>
+
+<div class="xp-bar">
+<div class="xp-fill" id="xpBar"></div>
+<p id="xpText">0 / 100 XP</p>
+</div>
+
+</div>
+
+<div class="rank-box">
+<h3>Rank</h3>
+<div id="rank">Gold</div>
+</div>
+
+<div class="medals-box">
+
+<h3>Medals</h3>
+
+<div class="medals-list">
+
+<img src="/static/images/medals/bronze.png" alt="Bronze" class="medal">
+<img src="/static/images/medals/silver.png" alt="Silver" class="medal">
+<img src="/static/images/medals/gold.png" alt="Gold" class="medal">
+<img src="/static/images/medals/legend.png" alt="Legend" class="medal">
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- RIGHT PANEL -->
+<aside class="profile-character">
+
+<div class="team-display-mini">
+
+<div class="team-card-mini side">
+<img src="/static/images/avatar/avatar_02.png" alt="Teammate 1">
+<span>P2</span>
+</div>
+
+<div class="team-card-mini main">
+<img src="/static/images/avatar/avatar_01.png" alt="Main Player">
+<span class="userName">Loading...</span>
+</div>
+
+<div class="team-card-mini side">
+<img src="/static/images/avatar/avatar_03.png" alt="Teammate 2">
+<span>P3</span>
+</div>
+
+</div>
+
+<button class="play-button" onclick="goToGame()">
+Play
+</button>
+
+</aside>
+
+</main>
+
+
+<!-- MATCHMAKING OVERLAY -->
+<div id="matchmaking" class="matchmaking hidden">
+
+<h3>Buscando partida...</h3>
+
+<p id="queueTimer">0s</p>
+
+<button class="cancel-button" onclick="cancelQueue()">
+Cancelar
+</button>
+
+</div>
+
+
+
+<script src="/static/js/userAccount.js"></script>
+<script src="/static/js/topbar.js"></script>
+<script src="/static/js/auth.js"></script>
+<script src="/static/js/products.js"></script>
+<script src="/static/js/app.js"></script>
+
+</body>
+</html>

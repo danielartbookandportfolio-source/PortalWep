@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PRIME RIFT</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet" href="/static/header.css">
+
+</head>
+
+<body>
+
+    <!-- TOP BAR -->
+    <header class="main-header">
+
+        <div class="brand-container"  onclick="goHome()">
+            <span class="brand-container-Text">
+                PRIME RIFT
+            </span>
+        </div>
+
+        <nav class="Top-left-tabs">
+            
+            <button id="homeButton">Inicio</button>
+            <button id="charactersButton">Personajes</button>
+            <button id="newsButton">Noticias</button>
+            <button id="storeButton">Tienda</button>
+
+        </nav>
+
+        <div class="buttomTopPanel" onclick="goToLogin()">
+            <h1 class="buttonTopPanel-Text">
+                Login
+            </h1>
+        </div>
+
+    </header>
+    
+    <!-- Panel Information -->
+    <section class="panelInfo">
+        
+        <div class="panelInfo-Outline">
+            
+            <div class="panelInfo-Image">
+                
+                <img id="PanelCurrentImage"
+                src="/static/images/menuPrincipal/menuPrincipal_01.png"
+                alt="Panel Image">
+                 
+                <!-- LEFT -->
+                <button type="button" class="hero-arrow left">❮</button>
+                
+                <!-- RIGHT -->
+                <button type="button" class="hero-arrow right">❯</button>
+                
+                <div class="panelInfo-text">
+                    <h1 id="panelTitle">Artefactos Magicos</h1>
+                    <p id="panelDesc">Descubre todo tipo de artefactos arcanos</p>
+                </div>
+                
+                <!-- DOTS -->
+                <div class="panel-dots"></div>
+            
+            </div>
+        
+        </div>
+    
+    </section>
+    
+    <!-- MAIN LAYOUT (PRODUCTOS + PANEL DERECHO) -->
+    <main class="page-layout">
+
+    </main>
+
+<p id="result"></p>
+
+
+    <!-- SCRIPTS -->
+    <script src="/static/js/routes.js" defer></script>
+    <script type="module" src="/static/js/index.js"></script>
+    <script src="/static/js/topbar.js" defer></script>
+    <script src="/static/js/auth.js" defer></script>
+    <script src="/static/js/products.js" defer></script>
+    <script src="/static/js/app.js" defer></script>
+
+</body>
+
+</html>
